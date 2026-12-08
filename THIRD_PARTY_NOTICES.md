@@ -37,3 +37,5 @@ repository.
 `src/publisher.js` (from gladys-ikea, through gladys-mystrom) and
 `src/blebox/http.js` (adapted from gladys-bsblan) come from integrations of
 the same author, under the Apache License 2.0 of this repository.
+
+BleBox and its logo are trademarks of Blebox Sp. z o.o. This integration is unofficial and is not affiliated with, endorsed or sponsored by Blebox Sp. z o.o.

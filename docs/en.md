@@ -97,3 +97,5 @@ asks you to type its address.
   airSensor, the slat tilt, the white temperature or the effects of the
   wLightBox.
 - No saunaBox, tvLiftBox nor gateController.
+
+BleBox and its logo are trademarks of Blebox Sp. z o.o. This integration is unofficial and is not affiliated with, endorsed or sponsored by Blebox Sp. z o.o.

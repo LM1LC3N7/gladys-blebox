@@ -102,3 +102,5 @@ demande de saisir son adresse.
   l'airSensor, ni l'inclinaison des lamelles, ni la température de blanc ou
   les effets des wLightBox.
 - Pas de saunaBox, tvLiftBox ni gateController.
+
+BleBox et son logo sont des marques de Blebox Sp. z o.o. Cette intégration est non officielle, sans lien avec Blebox Sp. z o.o. ni approuvée par Blebox Sp. z o.o.

@@ -52,6 +52,7 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- 2026-12-08 — Logo: permitted; no terms or logo clause on https://blebox.eu; logo from the site header https://blebox.eu/wp-content/themes/blebox/includes/img/logo.svg (dark card)
 - **SDK `^0.16.0`** (2026-11-04, migration wave 8): it adds the ai, tts and
   music types; no effect here (`poll_frequency` unused, the devices carry
   `should_poll: false`). Every feature already had a numeric `min` and `max`
